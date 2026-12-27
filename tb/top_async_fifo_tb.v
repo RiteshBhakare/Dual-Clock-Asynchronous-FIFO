@@ -3,7 +3,7 @@
 // Company: 
 // Engineer: 
 // 
-// Create Date: 19.12.2026 15:06:50
+// Create Date: 
 // Design Name: 
 // Module Name: top_async_fifo_tb
 // Project Name: 
@@ -32,7 +32,7 @@ reg [DATA_WIDTH-1:0] data_in;
 wire [DATA_WIDTH-1:0] data_out;
 wire full, empty;
 
-// DUT instantiation
+
 top_async_fifo #(
     .DEPTH(DEPTH),
     .DATA_WIDTH(DATA_WIDTH)
@@ -150,11 +150,8 @@ initial begin
     $finish;
 end
 
-// Monitor signals
 initial begin
-    $monitor("Time=%0t | WCLK=%b WEN=%b DATA_IN=%h | RCLK=%b REN=%b DATA_OUT=%h | FULL=%b EMPTY=%b",
-              $time, wclk, w_en, data_in,
-              rclk, r_en, data_out, full, empty);
+    $monitor("Time=%0t | WCLK=%b WEN=%b DATA_IN=%h | RCLK=%b REN=%b DATA_OUT=%h | FULL=%b EMPTY=%b", $time, wclk, w_en, data_in, rclk, r_en, data_out, full, empty);
 end
 
 endmodule
