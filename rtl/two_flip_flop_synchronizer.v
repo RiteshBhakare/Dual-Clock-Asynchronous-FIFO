@@ -3,7 +3,7 @@
 // Company: 
 // Engineer: 
 // 
-// Create Date: 19.12.2026 11:13:15
+// Create Date: 
 // Design Name: 
 // Module Name: two_flip_flop_synchronizer
 // Project Name: 
