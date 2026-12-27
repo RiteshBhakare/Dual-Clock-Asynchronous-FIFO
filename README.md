@@ -108,24 +108,6 @@ The original testbench checks full/empty with printed PASS/FAIL messages; it doe
 
 See [verification notes](docs/verification.md) for expected behavior and recommended corner cases.
 
-## Run the supplied testbench
-
-### Vivado
-
-1. Create an RTL project for your target FPGA.
-2. Add all five files in `rtl/` as design sources and set `top_async_fifo` as the design top.
-3. Add `tb/top_async_fifo_tb.v` as a simulation source and set `top_async_fifo_tb` as the simulation top.
-4. Run behavioral simulation until the testbench finishes; inspect full/empty, data signals and binary/Gray pointers.
-
-### Icarus Verilog (alternative)
-
-From the repository root, with Icarus Verilog installed:
-
-```sh
-mkdir -p build
-iverilog -g2012 -s top_async_fifo_tb -o build/fifo.vvp rtl/*.v tb/top_async_fifo_tb.v
-vvp build/fifo.vvp
-```
 
 ## Repository layout
 
