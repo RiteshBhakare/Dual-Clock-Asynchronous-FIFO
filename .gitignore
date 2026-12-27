@@ -1,0 +1,18 @@
+# Simulator and FPGA tool output
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.jou
+*.log
+*.wdb
+*.pb
+*.dcp
+*.bit
+xsim.dir/
+build/
+*.vcd
+*.vvp
